@@ -1,0 +1,23 @@
+# Ortam değişkenleri ve gizli anahtarlar
+.env
+.streamlit/secrets.toml
+secrets.toml
+
+# Sanal ortamlar
+venv/
+.venv/
+env/
+
+# Python önbellek dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Çıktı görselleri
+figure/
+
+# IDE ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
